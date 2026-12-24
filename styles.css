@@ -1,0 +1,88 @@
+@font-face {
+  font-family: Frutiger;
+  src: url(fonts/Frutiger.ttf);
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+	color: #070509;
+	font-family: "Frutiger", sans-serif;
+	
+	background-color: #40baf7;
+	background-image: url("images/frutiger-eco-2-modified.webp");
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	background-attachment: fixed;
+}
+
+.frosted-glass {
+	--_base-glass-color: var(--base-glass-color, #ffffff);
+	
+	--top-glass-color: color-mix(in srgb, var(--base-glass-color), transparent 10%);
+	--bottom-glass-color: color-mix(in srgb, var(--base-glass-color), #5550 30%);
+	
+	border-radius: 12px;
+	border: 1px solid #ffffff10;
+	background-color: var(--base-glass-color);
+	background: linear-gradient(
+		180deg,
+		var(--top-glass-color) 0%,
+		var(--bottom-glass-color) 100%
+	);
+}
+
+.gel {
+	--_core-gel-color: var(--core-gel-color, #ffffff);
+	--_tone-gel-color: var(--tone-gel-color, var(--_core-gel-color));
+	
+	--blend-gel-color: color-mix(in srgb, var(--_core-gel-color) 50%, var(--_tone-gel-color) 50%);
+	
+	--toprim-gel-color: color-mix(in srgb, var(--_core-gel-color), #000f 20%);
+	--highlight-gel-color: color-mix(in srgb, var(--_core-gel-color), #ffff 70%);
+	--brightspot-gel-color: color-mix(in srgb, var(--blend-gel-color), #fffb 30%);
+	--darkspot-gel-color: color-mix(in srgb, var(--_tone-gel-color), #000b 20%);
+	--pure-gel-color: oklch(from var(--_tone-gel-color) l calc(c * 1.35) h);
+	--bottomrim-gel-color: color-mix(in srgb, var(--blend-gel-color), #000f 20%);
+	
+	border-radius: 12px;
+	border: 1px solid #0007;
+	background-color: var(--blend-gel-color);
+	background: radial-gradient(
+		ellipse at center,
+		#fff0 0%,
+		#fff0 90%,
+		color-mix(in srgb, var(--blend-gel-color), transparent 70%) 95%,
+		var(--blend-gel-color) 100%
+	),
+	linear-gradient(
+		180deg,
+		var(--toprim-gel-color) 0%,
+		var(--highlight-gel-color) 2%,
+		var(--_core-gel-color) 35%,
+		var(--_core-gel-color) 40%,
+		var(--brightspot-gel-color) 50%,
+		var(--_tone-gel-color) 60%,
+		var(--pure-gel-color) 95%,
+		var(--darkspot-gel-color) 98%,
+		var(--bottomrim-gel-color) 100%
+	);
+	
+	padding: 0.5em 0.5em 0.5em 0.5em;
+}
+
+.spacer {
+	padding: 1em 1em 1em 1em;
+}
+
+.left-floater {
+	float: left;
+	margin-right: 1em;
+}
+
+.right-floater {
+	float: right;
+	margin-left: 1em;
+}
