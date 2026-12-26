@@ -86,3 +86,52 @@ body {
 	float: right;
 	margin-left: 1em;
 }
+
+.tracklist {
+	list-style: none;
+	display: block;
+}
+
+.track {
+	padding: 0;
+	display: flex;
+	flex: 
+}
+
+.track_index {
+	flex: 1;
+	padding-left: 0px;
+	padding-right: 5px;
+}
+
+.track_name {
+	flex: auto;
+	padding-left: 5px;
+	padding-right: 5px;
+}
+
+.track_runtime {
+	flex: 1;
+	padding-left: 5px;
+	padding-right: 0px;
+}
+
+.version-bar {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	margin: 5px 0;
+}
+
+.version-bar_links {
+	display: flex;
+	list-style: none;
+	padding: 0;
+	margin: 0 0;
+	gap: 10px;
+}
+
+.version-bar_links li:not(:last-child)::after {
+  content: "|";
+  margin-left: 10px;
+}
